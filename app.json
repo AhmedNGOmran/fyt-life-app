@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "FYT Life",
+    "slug": "fyt-life-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101214",
+    "splash": {
+      "backgroundColor": "#101214"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#101214"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
