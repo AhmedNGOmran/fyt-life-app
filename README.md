@@ -63,6 +63,18 @@ No build needed — it runs in Expo Go with only the project's bundled modules
 If the phone cannot reach the dev server, check the Wi-Fi network and the
 machine's firewall; `npx expo start --tunnel` is a fallback (slower).
 
+## Run it in a browser instead (no Expo Go, no sign-in)
+
+The project also has web support (`react-dom` + `react-native-web`):
+
+```sh
+npx expo start --web --tunnel
+```
+
+Open the tunnel URL it prints in any browser (Safari on the iPhone works).
+Same app, same saved sessions (stored in the browser), no Expo account
+needed. Add it to the Home Screen from Safari to make it feel like an app.
+
 ## Develop
 
 ```sh
