@@ -35,7 +35,8 @@ web space, as a phone app. Same 43 exercises, same dark gym theme
 Exercise data lives in `src/data/exercises.ts`, extracted verbatim from the
 shareable space (`~/workspace/ts-spaces/fyt-strength-phase-1-shareable/index.html`).
 Photos are the plan's own demo images, embedded as base64 data URIs in
-`src/data/images.ts` (max 800 px wide, quality 68) — the GitHub connection
+`src/data/images.ts` (which merges `images-1.ts` to `images-4.ts`;
+max 640 px wide, quality 60) — the GitHub connection
 can only push text files, not binary photos, so the photos live in the code
 as text and the app works exactly the same. Originals are kept in
 `assets/images/` (not pushed). To change a photo, replace the file there and
