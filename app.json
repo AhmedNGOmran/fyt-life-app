@@ -20,6 +20,18 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b62540d7-04f4-4a04-b9e3-9c2a2cf4bf29"
+      }
+    },
+    "owner": "ahmedngomrans-team",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b62540d7-04f4-4a04-b9e3-9c2a2cf4bf29"
+    }
   }
 }
